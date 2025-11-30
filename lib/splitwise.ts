@@ -29,6 +29,7 @@ export interface SplitwiseExpense {
   cost: string;
   currency_code: string;
   date: string;
+  payment: boolean;
   category: {
     name: string;
   };
